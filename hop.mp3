@@ -1,0 +1,26 @@
+# Hop Sound Effect for चरा उड Game
+
+This is a placeholder for the hop sound effect. The game will automatically create a fallback hop sound using Web Audio API if this file is not available.
+
+## Hop Sound Features:
+
+### 🔊 Sound Effect:
+- **800Hz frequency** for a crisp hop sound
+- **Short duration** (0.1 seconds) for quick feedback
+- **Exponential decay** for natural sound fade
+- **Triggers on every bird jump**
+
+### 🎮 Integration:
+- **Automatic playback** when bird jumps
+- **Respects sound settings** (can be muted)
+- **Fallback audio** using Web Audio API
+- **No delay** for immediate feedback
+
+## How to Add Real Hop Sound:
+
+Replace `hop.mp3` with a short audio file (0.1-0.2 seconds) containing:
+- A quick "pop" or "whoosh" sound
+- Higher frequency for crispness
+- Clean audio without background noise
+
+The game will automatically use this file if available, or generate a synthetic hop sound using Web Audio API!
