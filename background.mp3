@@ -1,0 +1,37 @@
+# Background Music for चरा उड Game
+
+This is a placeholder for background music. The game will automatically create fallback music using Web Audio API if this file is not available.
+
+## Audio Features Implemented:
+
+### 🎵 Background Music:
+- **Automatic background music** that plays when the game starts
+- **Fallback melody** using Web Audio API (A, B, C, D, E, D, C, B pattern)
+- **Gentle volume** (0.05) for non-intrusive background sound
+- **Loop functionality** for continuous playback
+- **Music toggle button** (🎵/🔇) in top-right corner
+
+### 🔊 Sound Effects:
+- **Hop sound** when bird jumps (800Hz short burst)
+- **Game over sound** from existing MP3 file
+- **Sound effects toggle** (🔊/🔇) next to music button
+- **Fallback audio** using Web Audio API for all sounds
+
+### 🎮 Audio Controls:
+- **Separate controls** for music and sound effects
+- **Persistent settings** saved in localStorage
+- **Visual feedback** with different icons for each control
+- **Hover effects** on all audio buttons
+
+### 📱 Responsive Design:
+- **Mobile-optimized** button sizes
+- **Proper spacing** for both audio controls
+- **Touch-friendly** interface
+
+## How to Add Real Audio Files:
+
+1. **Background Music**: Replace `background.mp3` with your preferred background music file
+2. **Hop Sound**: Replace `hop.mp3` with a short jump/hop sound effect
+3. **Game Over Sound**: Already implemented with `game over.mp3`
+
+The game will automatically fall back to Web Audio API generated sounds if the MP3 files are not available, ensuring the audio experience works on all devices!
